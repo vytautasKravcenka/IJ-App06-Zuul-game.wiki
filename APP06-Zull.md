@@ -76,7 +76,7 @@ The design must be an extension of this basic design.
 6. Using each command word
 7. Updating the player status and score
    
-## Programming Issues (20 marks for 10 issues)
+## Programming Issues (20 marks for 5* issues)
 *done*
 
 ## Application Evaluation (10 Marks for 5 improvements)
