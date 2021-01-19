@@ -45,26 +45,26 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from Hallway | "go north" from Hallway | Enter Bedroom | You are in bedroom. | |    
-| 02 | South from Hallway | "go south" from Hallway | No exit message | There is no door! | |    
-| 03 | No Direction | "go" from Hallway | Go where? message | Go where? | |  
-| 04 | Take cup | "take cup" in living room | unreachable message | You try to reach up the wardrobe but the cup is too high to reach. Perhaps you should try to use something to get it. | |    
-| 05 | Take gloves | "take gloves" in bedroom | successful message | You picked up gloves | |    
-| 06 | Take broom (wrong room) | "take broom" in bedroom | no item message | There is no item with 'broom' name in this room. | |  
-| 07 | Use broom (wrong room) | "use broom" in hallway | can't use in room message | Can't use broom in this room! | |    
-| 08 | Use gloves | "use gloves" in garden | successful use message | You put on the gloves and take the leaves of the plant. You picked up leaf | |    
-| 09 | Add 1 ingredient to mixer | "use leaf/H2O_cup" | need 1 more message | Successfully added leaf to the mixer! Seems like we need to add more products in the mixer (needs one more item) | |  
-| 10 | Add 2 ingredient to mixer | "use leaf/H2O_cup" | Acid acquired | Successfully added H2O_cup to the mixer! beep bloop blab mixer worked fine! You made acid! | |    
-| 11 | Score check | "score" | prints your score | Your current score is: 40 | |    
-| 12 | Long room description | "look_around" | long description printed | A weird living room with lots of bookshelves. There seems to be a cup on one of the tall wardrobes.. Exits: east south north west. There seems to be no items in this room. | |  
-| 13 | Inventory | "inventory" | inventory printed | Items in your inventory: gloves cup  | |    
-| 14 | Quit application | "quit" | App closed message | Thank you for playing.  Good bye. | |    
-| 15 | Win | "use key" | won message | Congratulations you have beaten the game! Final score: 460 | |  
-| 16 | Lost | any command | no time left message | You lost all energy and fainted! Thank you for playing.  Good bye. | |    
-| 17 | Enter locked room | "go south" in living room | locked message | Whatever lies behind this door smells delicious! A rusty handle on the door doesn't move and you can't open the door.. | |    
-| 18 | Use item (not in inventory) | "use gloves" | no item in inventory | There is no item like that in your inventory! | |  
-| 19 | No item | "use" | use what? | Use what? | |    
-| 20 | Unlock room | "use acid" in living room | unlocked message | The handle was melted! Now you can access the kitchen | |    
+| 01 | North from Hallway | "go north" from Hallway | Enter Bedroom | You are in bedroom. | worked |    
+| 02 | South from Hallway | "go south" from Hallway | No exit message | There is no door! | worked |    
+| 03 | No Direction | "go" from Hallway | Go where? message | Go where? | worked |  
+| 04 | Take cup | "take cup" in living room | unreachable message | You try to reach up the wardrobe but the cup is too high to reach. Perhaps you should try to use something to get it. | worked |    
+| 05 | Take gloves | "take gloves" in bedroom | successful message | You picked up gloves | worked |    
+| 06 | Take broom (wrong room) | "take broom" in bedroom | no item message | There is no item with 'broom' name in this room. | worked |  
+| 07 | Use broom (wrong room) | "use broom" in hallway | can't use in room message | Can't use broom in this room! | worked |    
+| 08 | Use gloves | "use gloves" in garden | successful use message | You put on the gloves and take the leaves of the plant. You picked up leaf | worked |    
+| 09 | Add 1 ingredient to mixer | "use leaf/H2O_cup" | need 1 more message | Successfully added leaf to the mixer! Seems like we need to add more products in the mixer (needs one more item) | worked |  
+| 10 | Add 2 ingredient to mixer | "use leaf/H2O_cup" | Acid acquired | Successfully added H2O_cup to the mixer! beep bloop blab mixer worked fine! You made acid! | worked |    
+| 11 | Score check | "score" | prints your score | Your current score is: 40 | worked |    
+| 12 | Long room description | "look_around" | long description printed | A weird living room with lots of bookshelves. There seems to be a cup on one of the tall wardrobes.. Exits: east south north west. There seems to be no items in this room. | worked |  
+| 13 | Inventory | "inventory" | inventory printed | Items in your inventory: gloves cup  | worked |    
+| 14 | Quit application | "quit" | App closed message | Thank you for playing.  Good bye. | worked |    
+| 15 | Win | "use key" | won message | Congratulations you have beaten the game! Final score: 460 | worked |  
+| 16 | Lost | any command | no time left message | You lost all energy and fainted! Thank you for playing.  Good bye. | worked |    
+| 17 | Enter locked room | "go south" in living room | locked message | Whatever lies behind this door smells delicious! A rusty handle on the door doesn't move and you can't open the door.. | worked |    
+| 18 | Use item (not in inventory) | "use gloves" | no item in inventory | There is no item like that in your inventory! | worked |  
+| 19 | No item | "use" | use what? | Use what? | worked |    
+| 20 | Unlock room | "use acid" in living room | unlocked message | The handle was melted! Now you can access the kitchen | worked |    
   
 ## Game Walkthroughs (Testing 40% of total)
 *will be done in class or via recording*
